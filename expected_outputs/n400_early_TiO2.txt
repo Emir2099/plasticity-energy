@@ -1,0 +1,29 @@
+TiO2 (Garg Table 1, sf=1.05, sf_pd=1.057; Joule write energy, assumed 200 ns pulses): selection on validation accuracy, report on test accuracy; 8 configurations, seeds per configuration [5]
+rule      target  val energy     test energy (se%)  seeds reach  configuration
+all2all      70%      100 uJ      85.1 uJ (+-2.5%)  5/5          all2all ep=0.01 ratio=0
+all2all      75%      169 uJ       143 uJ (+-2.3%)  5/5          all2all ep=0.01 ratio=0
+all2all      80%      420 uJ       315 uJ (+-7.2%)  5/5          all2all ep=0.01 ratio=0
+all2all      85%  not reached
+nearest      70%     95.9 uJ      88.1 uJ (+-2.7%)  5/5          nearest ep=0.02 ratio=0
+nearest      75%      166 uJ       141 uJ (+-2.3%)  5/5          nearest ep=0.02 ratio=0
+nearest      80%      396 uJ       293 uJ (+-6.8%)  5/5          nearest ep=0.02 ratio=0
+nearest      85%  not reached
+oja          70%      266 uJ       229 uJ (+-3.6%)  5/5          oja eh=0.00025
+oja          75%      463 uJ       405 uJ (+-2.9%)  5/5          oja eh=0.00025
+oja          80%      998 uJ       761 uJ (+-4.1%)  5/5          oja eh=0.00025
+oja          85%  not reached
+postwin      70%      103 uJ      87.6 uJ (+-3.7%)  5/5          postwin ep=0.01 ratio=0.25
+postwin      75%      172 uJ       145 uJ (+-3.7%)  5/5          postwin ep=0.01 ratio=0.25
+postwin      80%      364 uJ       307 uJ (+-4.1%)  5/5          postwin ep=0.01 ratio=0.25
+postwin      85%  not reached
+
+Accuracy of every configuration, mean over seeds: peak of the seed-mean curve, validation then test, and test at the last checkpoint
+configuration                                seeds  val peak test peak test final test se
+all2all ep=0.01 ratio=0                          5     83.5%     84.8%      84.8%    0.3
+all2all ep=0.005 ratio=0                         5     82.1%     83.3%      83.3%    0.4
+nearest ep=0.01 ratio=0                          5     83.6%     84.8%      84.8%    0.3
+nearest ep=0.02 ratio=0                          5     83.4%     84.5%      84.2%    0.4
+oja eh=0.00025                                   5     80.9%     81.8%      81.8%    0.3
+postwin ep=0.01 ratio=1                          5     85.1%     86.2%      86.2%    0.5
+postwin ep=0.01 ratio=0.25                       5     84.6%     85.8%      85.8%    0.2
+postwin ep=0.005 ratio=0.5                       5     83.4%     84.5%      84.5%    0.4

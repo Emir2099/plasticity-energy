@@ -1,0 +1,8 @@
+target 60%
+   vdsp        147 uJ +-  9.2%  N=100 P_VBG0.99_P_VTH12            samples    515
+target 70%
+   vdsp        227 uJ +-  7.6%  N=100 P_VBG0.99_P_VTH8             samples    591
+target 75%
+   vdsp        862 uJ +- 12.9%  N=100 P_VBG0.99_P_VTH8             samples   2640
+target 78%
+   vdsp     not reached by all 5 seeds

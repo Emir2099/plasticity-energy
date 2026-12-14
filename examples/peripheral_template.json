@@ -1,0 +1,10 @@
+{
+  "_how_to": "Replace every null. Each energy term takes exactly ONE form: {\"direct_J\": x} or {\"cap_F\": c, \"volt_V\": v} (E = C*V^2 per charge and discharge) or, for rule_eval only, {\"ops\": n, \"j_per_op\": e}. Write 0 for a term that does not apply. Run: python3 -I step3_assemble.py step1_out.json step2_out.json peripheral.json --out my_device.json",
+
+  "input_spike": { "_comment": "encoder and routing energy per input spike", "direct_J": null },
+  "output_spike": { "_comment": "neuron firing plus global inhibition per output spike", "direct_J": null },
+  "write_op_overhead": { "_comment": "row and column selection or driver setup per write operation (one synapse updated)", "direct_J": null },
+  "rule_eval": { "_comment": "trace or comparator arithmetic per weight-change evaluation. Digital example: {\"ops\": 4, \"j_per_op\": 1e-14}", "direct_J": null },
+  "static": { "_comment": "leakage and idle power while training, in watts. Alternative form: {\"current_A\": x, \"volt_V\": y}", "direct_W": null },
+  "sample_time_s": 0.1
+}

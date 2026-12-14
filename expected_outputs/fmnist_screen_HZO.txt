@@ -1,0 +1,24 @@
+results/fmnist/screen_HZO.jsonl: 22 configurations, seeds [21]
+rule           ep  ratio        eh  variant  samples  val peak  val last
+all2all     0.005      0         0             20000     66.0%     66.0%
+all2all      0.01      0         0             20000     68.0%     67.2%
+all2all      0.02      0         0             20000     69.6%     69.6%
+all2all      0.04      0         0             20000     71.0%     68.6%
+nearest     0.005      0         0             20000     64.5%     64.5%
+nearest      0.01      0         0             20000     65.7%     65.7%
+nearest      0.02      0         0             20000     69.2%     69.2%
+nearest      0.04      0         0             20000     70.3%     68.4%
+oja             0      0  0.000125             20000     59.6%     59.6%
+oja             0      0   0.00025             20000     63.3%     63.3%
+oja             0      0    0.0005             20000     63.2%     61.7%
+postwin     0.005      0         0             20000     67.2%     67.2%
+postwin     0.005    0.5         0             20000     67.4%     67.4%
+postwin      0.01      0         0             20000     68.3%     68.1%
+postwin      0.01    0.5         0             20000     69.2%     68.7%
+postwin      0.02      0         0             20000     70.3%     69.6%
+postwin      0.02    0.5         0             20000     69.9%     67.2%
+postwin      0.04      0         0             20000     71.4%     67.9%
+postwin      0.04    0.5         0             20000     71.8%     66.8%
+postwin      0.01      0         0  P_VTH16    20000     69.6%     69.6%
+postwin      0.02      0         0  P_VTH16    20000     71.4%     71.3%
+postwin      0.04      0         0  P_VTH16    20000     68.3%     66.3%

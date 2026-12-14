@@ -1,0 +1,34 @@
+{
+  "_how_to": "Replace every null with a number in SI units (joules, seconds, volts, siemens). Write 0 for a term that does not apply. Keys starting with an underscore are ignored. Run: python3 -I src/energy_model.py examples/ideal_device_runs.jsonl examples/device_template.json",
+  "name": "my device (fill in)",
+
+  "read": {
+    "_comment": "model 'conductance': read energy = v_read_V^2 * t_read_s * g_max_S * (sum of normalised conductance read). g_max_S is the conductance at the top state (weight 1.0); the lowest state is 0.02 of it. Use model 'constant' with e_per_synapse_read_J instead if you only have one energy per synapse read.",
+    "model": "conductance",
+    "v_read_V": null,
+    "t_read_s": null,
+    "g_max_S": null
+  },
+
+  "write": {
+    "_comment": "One pulse = one state step attempted. model 'conductance': energy = e_fixed_J + v_V^2 * t_s * g_max_S * (normalised conductance of the device before the pulse), i.e. Joule heating at the pulse voltage. model 'constant': e_fixed_J only. Potentiation and depression are separate because their pulses usually differ.",
+    "ltp": { "model": "conductance", "e_fixed_J": null, "v_V": null, "t_s": null, "g_max_S": null },
+    "ltd": { "model": "conductance", "e_fixed_J": null, "v_V": null, "t_s": null, "g_max_S": null },
+    "e_per_write_op_J": null
+  },
+
+  "e_input_spike_J": null,
+  "e_output_spike_J": null,
+  "e_rule_eval_J": null,
+  "p_static_W": null,
+  "sample_time_s": 0.1,
+
+  "_units": {
+    "e_per_write_op_J": "overhead per write operation (one synapse updated with at least one pulse): row/column selection, driver setup",
+    "e_input_spike_J": "encoder and routing, per input spike (all input spikes, including those gated by inhibition)",
+    "e_output_spike_J": "neuron firing plus global inhibition, per output spike",
+    "e_rule_eval_J": "trace or comparator arithmetic per weight-change evaluation (rate Hebbian evaluates every step, STDP rules evaluate at spikes)",
+    "p_static_W": "leakage and idle power while training",
+    "sample_time_s": "wall time per training sample; the simulator uses 100 steps of 1 ms"
+  }
+}

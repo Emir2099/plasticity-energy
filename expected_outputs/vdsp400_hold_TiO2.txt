@@ -1,0 +1,12 @@
+TiO2 (Garg Table 1, sf=1.05, sf_pd=1.057; Joule write energy, assumed 200 ns pulses): selection on validation accuracy, report on test accuracy; 3 configurations, seeds per configuration [5]
+rule      target  val energy     test energy (se%)  seeds reach  configuration
+vdsp         70%      235 uJ       230 uJ (+-1.9%)  5/5          vdsp ep=0 ratio=0 P_VBG0.99_P_VTH8
+vdsp         75%      377 uJ       351 uJ (+-4.3%)  5/5          vdsp ep=0 ratio=0 P_VBG0.99_P_VTH8
+vdsp         80%      735 uJ       607 uJ (+-8.8%)  5/5          vdsp ep=0 ratio=0 P_VBG0.99_P_VTH8
+vdsp         85%     4.18 mJ      3.31 mJ (+-5.5%)  5/5          vdsp ep=0 ratio=0 P_VBG0.99_P_VTH12
+
+Accuracy of every configuration, mean over seeds: peak of the seed-mean curve, validation then test, and test at the last checkpoint
+configuration                                seeds  val peak test peak test final test se
+vdsp ep=0 ratio=0 P_VBG0.99_P_VTH12              5     86.0%     86.8%      86.8%    0.3
+vdsp ep=0 ratio=0 P_VBG0.99_P_VTH8               5     84.8%     86.1%      86.1%    0.3
+vdsp ep=0 ratio=0 P_VBG0.99_P_VTH16              5     79.6%     81.1%      81.1%    0.3

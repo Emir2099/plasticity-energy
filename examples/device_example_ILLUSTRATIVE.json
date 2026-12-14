@@ -1,0 +1,15 @@
+{
+  "_warning": "ILLUSTRATIVE ORDER-OF-MAGNITUDE NUMBERS FOR A GENERIC MEMRISTIVE CROSSBAR. NOT MEASURED. DO NOT QUOTE RESULTS FROM THIS FILE. Use it only to see the script run.",
+  "name": "ILLUSTRATIVE generic crossbar (not measured)",
+  "read": { "model": "conductance", "v_read_V": 0.2, "t_read_s": 1e-8, "g_max_S": 1e-4 },
+  "write": {
+    "ltp": { "model": "conductance", "e_fixed_J": 0.0, "v_V": 1.5, "t_s": 5e-8, "g_max_S": 1e-4 },
+    "ltd": { "model": "conductance", "e_fixed_J": 0.0, "v_V": 1.5, "t_s": 5e-8, "g_max_S": 1e-4 },
+    "e_per_write_op_J": 1e-12
+  },
+  "e_input_spike_J": 1e-12,
+  "e_output_spike_J": 1e-11,
+  "e_rule_eval_J": 1e-13,
+  "p_static_W": 0.0,
+  "sample_time_s": 0.1
+}

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or the saved results, please cite the paper and this repository."
+title: "Training energy of local plasticity rules on memristive synapses: code, saved results and checks"
+version: "14"
+type: software
+license: MIT
+authors:
+  - given-names: "Emir"
+    family-names: "Husain"
+    orcid: "https://orcid.org/0009-0003-2158-6629"
+    repository-code: "https://github.com/Emir2099/plasticity-energy"
+preferred-citation:
+  type: article
+  title: "Training energy of local plasticity rules on memristive synapses: a matched-accuracy comparison in a winner-take-all spiking network"
+  authors:
+    - given-names: "Emir"
+      family-names: "Husain"
+      orcid: "https://orcid.org/0009-0003-2158-6629"

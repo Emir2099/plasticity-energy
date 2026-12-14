@@ -1,0 +1,8 @@
+target 60%
+   postwin    43.3 uJ +-  1.0%  N=100 rate=0.02 ltd_ratio=0.5      samples    424
+target 70%
+   postwin    85.5 uJ +- 13.0%  N=100 rate=0.02 ltd_ratio=0.5      samples    841
+target 75%
+   postwin     178 uJ +- 13.8%  N=100 rate=0.02 ltd_ratio=0.5      samples   1786
+target 78%
+   postwin     401 uJ +- 20.2%  N=100 rate=0.02 ltd_ratio=0.5      samples   4126

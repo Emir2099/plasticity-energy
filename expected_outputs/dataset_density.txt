@@ -1,0 +1,2 @@
+MNIST          images 60000  nonzero pixels 19.1%  mean intensity 0.131
+Fashion-MNIST  images 60000  nonzero pixels 49.8%  mean intensity 0.286

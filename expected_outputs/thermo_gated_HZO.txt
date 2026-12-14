@@ -1,0 +1,75 @@
+=== gate probability 1
+HZO (Garg Table 1, sf=1.05, sf_pd=1.2; Joule write energy, assumed 200 ns pulses)
+E_bit = kT ln(1/delta) = 2.87e-21 J (T = 300 K, delta = 0.5); b = ceil(log2 n_states) of the device table; selection on acc_val, report on acc
+Counts are means over seeds at the target. gap = modelled Joule energy / E_ref, E_ref = (W + M) b E_bit, W = write pulses.
+rule      target         M    pulses       ops     steps     reads    E_write   J/pulse  E_total      E_ref   write gap (se%)  total gap (se%)   gap, W=ops gap, W=steps
+gated        70%    313600  4.74e+05  4.73e+05  4.73e+05  5.38e+07     572 pJ  1.21e-15  3.66 nJ    13.6 fJ    4.21e+04 (1.3)   2.69e+05 (1.8)     4.21e+04     4.22e+04
+gated        75%    313600  8.56e+05  6.07e+05  8.54e+05  5.77e+07     1.1 nJ  1.29e-15   4.5 nJ    20.1 fJ    5.46e+04 (2.3)   2.22e+05 (2.9)     6.93e+04     5.47e+04
+gated        80%    313600  1.16e+06  8.36e+05  1.16e+06  8.10e+07    1.52 nJ  1.31e-15  6.39 nJ    25.5 fJ    5.97e+04 (1.5)   2.50e+05 (1.8)     7.68e+04     5.98e+04
+gated        85%    313600  1.70e+06  1.24e+06  1.70e+06  1.24e+08    2.27 nJ  1.33e-15  9.91 nJ    34.7 fJ    6.52e+04 (1.2)   2.84e+05 (2.0)     8.45e+04     6.53e+04
+gated        88%    313600  2.57e+06  1.92e+06  2.57e+06  2.02e+08    3.53 nJ  1.37e-15  16.5 nJ    49.7 fJ    7.09e+04 (1.0)   3.31e+05 (2.2)     9.15e+04     7.10e+04
+
+Rescaling with delta: E_ref grows by ln(1/delta') / ln(1/delta), so every gap above is divided by that factor (the order of the rules does not change).
+  delta' = 0.001: E_bit = 2.86e-20 J, gaps divided by 9.97
+  delta' = 1e-06: E_bit = 5.72e-20 J, gaps divided by 19.9
+  delta' = 1e-09: E_bit = 8.58e-20 J, gaps divided by 29.9
+=== gate probability 0.3
+HZO (Garg Table 1, sf=1.05, sf_pd=1.2; Joule write energy, assumed 200 ns pulses)
+E_bit = kT ln(1/delta) = 2.87e-21 J (T = 300 K, delta = 0.5); b = ceil(log2 n_states) of the device table; selection on acc_val, report on acc
+Counts are means over seeds at the target. gap = modelled Joule energy / E_ref, E_ref = (W + M) b E_bit, W = write pulses.
+rule      target         M    pulses       ops     steps     reads    E_write   J/pulse  E_total      E_ref   write gap (se%)  total gap (se%)   gap, W=ops gap, W=steps
+gated        70%    313600  6.11e+05  4.25e+05  6.08e+05  5.13e+07     757 pJ  1.24e-15  3.72 nJ    15.9 fJ    4.75e+04 (1.0)   2.33e+05 (1.3)     5.95e+04     4.77e+04
+gated        75%    313600  7.48e+05  5.22e+05  7.45e+05  6.55e+07     934 pJ  1.25e-15  4.75 nJ    18.3 fJ    5.09e+04 (1.9)   2.58e+05 (3.1)     6.47e+04     5.11e+04
+gated        80%    313600  1.00e+06  7.01e+05  9.96e+05  9.24e+07    1.26 nJ  1.26e-15  6.71 nJ    22.6 fJ    5.57e+04 (0.7)   2.96e+05 (1.3)     7.22e+04     5.59e+04
+gated        85%    313600  1.57e+06  1.12e+06  1.57e+06  1.65e+08    2.04 nJ  1.29e-15  12.1 nJ    32.5 fJ    6.24e+04 (1.5)   3.69e+05 (3.7)     8.24e+04     6.26e+04
+gated        88%    313600  2.19e+06  1.57e+06  2.18e+06  2.59e+08     2.9 nJ  1.32e-15  19.1 nJ    43.1 fJ    6.72e+04 (0.7)   4.42e+05 (2.2)     8.92e+04     6.74e+04
+
+Rescaling with delta: E_ref grows by ln(1/delta') / ln(1/delta), so every gap above is divided by that factor (the order of the rules does not change).
+  delta' = 0.001: E_bit = 2.86e-20 J, gaps divided by 9.97
+  delta' = 1e-06: E_bit = 5.72e-20 J, gaps divided by 19.9
+  delta' = 1e-09: E_bit = 8.58e-20 J, gaps divided by 29.9
+=== gate probability 0.1
+HZO (Garg Table 1, sf=1.05, sf_pd=1.2; Joule write energy, assumed 200 ns pulses)
+E_bit = kT ln(1/delta) = 2.87e-21 J (T = 300 K, delta = 0.5); b = ceil(log2 n_states) of the device table; selection on acc_val, report on acc
+Counts are means over seeds at the target. gap = modelled Joule energy / E_ref, E_ref = (W + M) b E_bit, W = write pulses.
+rule      target         M    pulses       ops     steps     reads    E_write   J/pulse  E_total      E_ref   write gap (se%)  total gap (se%)   gap, W=ops gap, W=steps
+gated        70%    313600  5.84e+05  4.09e+05  5.81e+05  5.19e+07     721 pJ  1.23e-15   3.7 nJ    15.5 fJ    4.66e+04 (0.4)   2.39e+05 (0.9)     5.79e+04     4.68e+04
+gated        75%    313600  7.56e+05  5.31e+05  7.52e+05  7.19e+07     942 pJ  1.25e-15  5.12 nJ    18.4 fJ    5.11e+04 (0.8)   2.78e+05 (1.9)     6.47e+04     5.13e+04
+gated        80%    313600  9.77e+05  6.89e+05  9.73e+05  9.81e+07    1.23 nJ  1.26e-15  6.99 nJ    22.2 fJ    5.53e+04 (0.2)   3.14e+05 (0.9)     7.12e+04     5.55e+04
+gated        85%    313600  1.41e+06  1.00e+06  1.41e+06  1.61e+08    1.81 nJ  1.28e-15  11.5 nJ    29.7 fJ    6.08e+04 (0.7)   3.85e+05 (2.0)     7.98e+04     6.10e+04
+gated        88%    313600  2.22e+06  1.59e+06  2.22e+06  3.17e+08    2.94 nJ  1.32e-15  22.6 nJ    43.7 fJ    6.72e+04 (0.5)   5.17e+05 (1.5)     8.94e+04     6.74e+04
+
+Rescaling with delta: E_ref grows by ln(1/delta') / ln(1/delta), so every gap above is divided by that factor (the order of the rules does not change).
+  delta' = 0.001: E_bit = 2.86e-20 J, gaps divided by 9.97
+  delta' = 1e-06: E_bit = 5.72e-20 J, gaps divided by 19.9
+  delta' = 1e-09: E_bit = 8.58e-20 J, gaps divided by 29.9
+=== gate probability 0.03
+HZO (Garg Table 1, sf=1.05, sf_pd=1.2; Joule write energy, assumed 200 ns pulses)
+E_bit = kT ln(1/delta) = 2.87e-21 J (T = 300 K, delta = 0.5); b = ceil(log2 n_states) of the device table; selection on acc_val, report on acc
+Counts are means over seeds at the target. gap = modelled Joule energy / E_ref, E_ref = (W + M) b E_bit, W = write pulses.
+rule      target         M    pulses       ops     steps     reads    E_write   J/pulse  E_total      E_ref   write gap (se%)  total gap (se%)   gap, W=ops gap, W=steps
+gated        70%    313600  5.91e+05  4.15e+05  5.88e+05  5.45e+07     730 pJ  1.24e-15  3.86 nJ    15.6 fJ    4.68e+04 (1.1)   2.48e+05 (2.0)     5.81e+04     4.70e+04
+gated        75%    313600  9.70e+05  3.47e+05  9.64e+05  6.58e+07    1.25 nJ  1.29e-15  5.09 nJ    22.1 fJ    5.61e+04 (2.2)   2.29e+05 (3.4)     1.09e+05     5.63e+04
+gated        80%    313600  1.33e+06  4.76e+05  1.32e+06  9.50e+07    1.72 nJ  1.30e-15  7.35 nJ    28.2 fJ    6.10e+04 (0.5)   2.60e+05 (0.7)     1.27e+05     6.13e+04
+gated        85%    313600  2.14e+06  7.77e+05  2.13e+06  1.75e+08    2.86 nJ  1.33e-15  13.6 nJ    42.3 fJ    6.75e+04 (0.8)   3.20e+05 (2.4)     1.52e+05     6.78e+04
+gated        88%    313600  3.27e+06  1.20e+06  3.26e+06  3.20e+08    4.51 nJ  1.38e-15  24.7 nJ    61.8 fJ    7.29e+04 (0.7)   3.99e+05 (2.2)     1.73e+05     7.31e+04
+
+Rescaling with delta: E_ref grows by ln(1/delta') / ln(1/delta), so every gap above is divided by that factor (the order of the rules does not change).
+  delta' = 0.001: E_bit = 2.86e-20 J, gaps divided by 9.97
+  delta' = 1e-06: E_bit = 5.72e-20 J, gaps divided by 19.9
+  delta' = 1e-09: E_bit = 8.58e-20 J, gaps divided by 29.9
+=== gate probability 0
+HZO (Garg Table 1, sf=1.05, sf_pd=1.2; Joule write energy, assumed 200 ns pulses)
+E_bit = kT ln(1/delta) = 2.87e-21 J (T = 300 K, delta = 0.5); b = ceil(log2 n_states) of the device table; selection on acc_val, report on acc
+Counts are means over seeds at the target. gap = modelled Joule energy / E_ref, E_ref = (W + M) b E_bit, W = write pulses.
+rule      target         M    pulses       ops     steps     reads    E_write   J/pulse  E_total      E_ref   write gap (se%)  total gap (se%)   gap, W=ops gap, W=steps
+gated        70%    313600  7.43e+05  2.66e+05  7.38e+05  4.84e+07     945 pJ  1.27e-15  3.74 nJ    18.2 fJ    5.19e+04 (0.4)   2.05e+05 (0.3)     9.47e+04     5.22e+04
+gated        75%    313600  8.62e+05  3.09e+05  8.57e+05  5.73e+07     1.1 nJ  1.28e-15  4.43 nJ    20.3 fJ    5.43e+04 (1.0)   2.18e+05 (1.5)     1.03e+05     5.46e+04
+gated        80%    313600  1.29e+06  4.65e+05  1.28e+06  9.26e+07    1.68 nJ  1.30e-15  7.15 nJ    27.6 fJ    6.06e+04 (0.8)   2.58e+05 (1.5)     1.25e+05     6.08e+04
+gated        85%    313600  1.48e+06  1.05e+06  1.47e+06  1.83e+08     1.9 nJ  1.28e-15  12.9 nJ    30.9 fJ    6.15e+04 (0.7)   4.16e+05 (2.6)     8.06e+04     6.17e+04
+gated        88%    313600  2.23e+06  1.60e+06  2.23e+06  3.54e+08    2.96 nJ  1.32e-15  24.9 nJ    43.9 fJ    6.73e+04 (0.9)   5.64e+05 (2.7)     8.93e+04     6.74e+04
+
+Rescaling with delta: E_ref grows by ln(1/delta') / ln(1/delta), so every gap above is divided by that factor (the order of the rules does not change).
+  delta' = 0.001: E_bit = 2.86e-20 J, gaps divided by 9.97
+  delta' = 1e-06: E_bit = 5.72e-20 J, gaps divided by 19.9
+  delta' = 1e-09: E_bit = 8.58e-20 J, gaps divided by 29.9

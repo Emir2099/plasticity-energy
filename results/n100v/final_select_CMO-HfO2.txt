@@ -1,0 +1,12 @@
+postwin  ep=0.01 ratio=0.25 eh=0.0 variant=None: 70% 133 uJ, 75% 317 uJ, peak 81.8%
+postwin  ep=0.02 ratio=0.0 eh=0.0 variant=None: 70% 47.8 uJ, 75% 161 uJ, peak 76.3%
+postwin  ep=0.02 ratio=0.5 eh=0.0 variant=None: 70% 58.1 uJ, 75% 158 uJ, peak 81.1%
+postwin  ep=0.04 ratio=0.25 eh=0.0 variant=None: 70% 71.9 uJ, 75% 118 uJ, peak 79.0%
+postwin  ep=0.02 ratio=0.25 eh=0.0 variant=None: 70% 60.9 uJ, 75% 146 uJ, peak 80.4%
+nearest  ep=0.04 ratio=0.0 eh=0.0 variant=None: 70% 54 uJ, 75% 438 uJ, peak 75.2%
+nearest  ep=0.02 ratio=0.0 eh=0.0 variant=None: 70% 110 uJ, 75% -, peak 73.4%
+all2all  ep=0.04 ratio=0.0 eh=0.0 variant=None: 70% 75.4 uJ, 75% 166 uJ, peak 77.6%
+all2all  ep=0.02 ratio=0.0 eh=0.0 variant=None: 70% 49.9 uJ, 75% -, peak 74.6%
+all2all  ep=0.01 ratio=0.0 eh=0.0 variant=None: 70% 94.8 uJ, 75% 942 uJ, peak 75.3%
+oja      ep=0.0 ratio=0.0 eh=0.0005 variant=None: 70% -, 75% -, peak 69.3%
+wrote 11 configurations to results/n100v/final_cfg_CMO-HfO2.json

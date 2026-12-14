@@ -1,0 +1,74 @@
+HZO (Garg Table 1, sf=1.05, sf_pd=1.2; Joule write energy, assumed 200 ns pulses): three-factor (gated) arm, N=400, configuration chosen on validation accuracy, counts and energy on the 10,000 test images
+Table 1. Per gate probability pg (the probability that a right-class winner writes; a wrong-class winner always writes)
+   pg target  seeds  samples    pulses    E_write (se%)    E_rest    E_total (se%)  configuration
+    1    70%    5/5      509  4.74e+05     572 pJ (3.0)   3.08 nJ    3.66 nJ (3.5)  gated ep=0.02 ratio=0
+    1    75%    5/5      557  8.56e+05     1.1 nJ (8.5)   3.39 nJ     4.5 nJ (9.2)  gated ep=0.04 ratio=0
+    1    80%    5/5      777  1.16e+06    1.52 nJ (5.9)   4.86 nJ    6.39 nJ (6.2)  gated ep=0.04 ratio=0
+    1    85%    5/5     1178  1.70e+06    2.27 nJ (5.8)   7.64 nJ    9.91 nJ (6.6)  gated ep=0.04 ratio=0
+    1    88%    5/5     1889  2.57e+06    3.53 nJ (5.2)     13 nJ    16.5 nJ (6.4)  gated ep=0.04 ratio=0
+  0.3    70%    5/5      490  6.11e+05     757 pJ (2.8)   2.96 nJ    3.72 nJ (3.1)  gated ep=0.04 ratio=0 P_GATE0.3
+  0.3    75%    5/5      620  7.48e+05     934 pJ (5.5)   3.81 nJ    4.75 nJ (6.6)  gated ep=0.04 ratio=0 P_GATE0.3
+  0.3    80%    5/5      866  1.00e+06    1.26 nJ (2.5)   5.45 nJ    6.71 nJ (3.1)  gated ep=0.04 ratio=0 P_GATE0.3
+  0.3    85%    5/5     1513  1.57e+06    2.04 nJ (6.8)   10.1 nJ    12.1 nJ (9.0)  gated ep=0.04 ratio=0 P_GATE0.3
+  0.3    88%    5/5     2321  2.19e+06     2.9 nJ (3.6)   16.2 nJ    19.1 nJ (5.0)  gated ep=0.04 ratio=0 P_GATE0.3
+  0.1    70%    5/5      493  5.84e+05     721 pJ (1.0)   2.98 nJ     3.7 nJ (1.4)  gated ep=0.04 ratio=0 P_GATE0.1
+  0.1    75%    5/5      675  7.56e+05     942 pJ (2.5)   4.18 nJ    5.12 nJ (3.5)  gated ep=0.04 ratio=0 P_GATE0.1
+  0.1    80%    5/5      913  9.77e+05    1.23 nJ (0.9)   5.76 nJ    6.99 nJ (1.6)  gated ep=0.04 ratio=0 P_GATE0.1
+  0.1    85%    5/5     1464  1.41e+06    1.81 nJ (3.0)   9.65 nJ    11.5 nJ (4.4)  gated ep=0.04 ratio=0 P_GATE0.1
+  0.1    88%    5/5     2770  2.22e+06    2.94 nJ (2.8)   19.7 nJ    22.6 nJ (3.7)  gated ep=0.04 ratio=0 P_GATE0.1
+ 0.03    70%    5/5      517  5.91e+05     730 pJ (3.0)   3.13 nJ    3.86 nJ (3.9)  gated ep=0.04 ratio=0 P_GATE0.03
+ 0.03    75%    5/5      627  9.70e+05    1.25 nJ (7.8)   3.85 nJ    5.09 nJ (8.9)  gated ep=0.08 ratio=0 P_GATE0.03
+ 0.03    80%    5/5      896  1.33e+06    1.72 nJ (2.4)   5.63 nJ    7.35 nJ (2.4)  gated ep=0.08 ratio=0 P_GATE0.03
+ 0.03    85%    5/5     1610  2.14e+06    2.86 nJ (4.0)   10.7 nJ    13.6 nJ (5.5)  gated ep=0.08 ratio=0 P_GATE0.03
+ 0.03    88%    5/5     2831  3.27e+06    4.51 nJ (4.6)   20.2 nJ    24.7 nJ (6.0)  gated ep=0.08 ratio=0 P_GATE0.03
+    0    70%    5/5      465  7.43e+05     945 pJ (1.3)   2.79 nJ    3.74 nJ (1.1)  gated ep=0.08 ratio=0 P_GATE0
+    0    75%    5/5      549  8.62e+05     1.1 nJ (3.5)   3.32 nJ    4.43 nJ (3.9)  gated ep=0.08 ratio=0 P_GATE0
+    0    80%    5/5      874  1.29e+06    1.68 nJ (3.4)   5.47 nJ    7.15 nJ (4.1)  gated ep=0.08 ratio=0 P_GATE0
+    0    85%    5/5     1647  1.48e+06     1.9 nJ (2.9)     11 nJ    12.9 nJ (4.9)  gated ep=0.04 ratio=0 P_GATE0
+    0    88%    5/5     3047  2.23e+06    2.96 nJ (4.6)   21.9 nJ    24.9 nJ (6.4)  gated ep=0.04 ratio=0 P_GATE0
+
+Table 2. Gate levels against the ungated labelled arm
+   pg target       samples      pulses     E_write     E_total   (ratio to the ungated labelled arm, pg = 1; * = more than 2 se from 1)
+  0.3    70%         0.96        1.29*       1.32*       1.02 
+  0.3    75%         1.11        0.87        0.85        1.05 
+  0.3    80%         1.11        0.86*       0.83*       1.05 
+  0.3    85%         1.28*       0.92        0.90        1.22 
+  0.3    88%         1.23*       0.85*       0.82*       1.16 
+  0.1    70%         0.97        1.23*       1.26*       1.01 
+  0.1    75%         1.21        0.88        0.85        1.14 
+  0.1    80%         1.17*       0.84*       0.81*       1.09 
+  0.1    85%         1.24*       0.83*       0.80*       1.16 
+  0.1    88%         1.47*       0.87*       0.83*       1.37*
+ 0.03    70%         1.01        1.25*       1.28*       1.06 
+ 0.03    75%         1.13        1.13        1.13        1.13 
+ 0.03    80%         1.15*       1.14*       1.13        1.15 
+ 0.03    85%         1.37*       1.26*       1.26*       1.37*
+ 0.03    88%         1.50*       1.27*       1.28*       1.50*
+    0    70%         0.91*       1.57*       1.65*       1.02 
+    0    75%         0.99        1.01        1.00        0.98 
+    0    80%         1.12        1.11        1.10        1.12 
+    0    85%         1.40*       0.87*       0.84*       1.30*
+    0    88%         1.61*       0.87*       0.84*       1.51*
+
+Table 3. Unlabelled rules of the earlier runs
+rule      target      pulses   E_write   E_total   (unlabelled rules of the earlier N=400 runs; last column: ungated labelled arm / this rule, E_total)
+all2all      70%    9.43e+05   1.13 nJ   6.21 nJ   0.589
+all2all      75%    1.43e+06   1.77 nJ   10.3 nJ   0.438
+all2all      80%    2.56e+06   3.41 nJ   23.3 nJ   0.274
+all2all      85%  not reached
+all2all      88%  not reached
+nearest      70%    8.91e+05   1.03 nJ   7.93 nJ   0.461
+nearest      75%    1.29e+06   1.56 nJ   12.7 nJ   0.354
+nearest      80%    2.32e+06   3.02 nJ   29.2 nJ   0.219
+nearest      85%  not reached
+nearest      88%  not reached
+oja          70%    9.54e+05   1.14 nJ   95.4 nJ   0.038
+oja          75%    1.35e+06   1.66 nJ    139 nJ   0.032
+oja          80%  not reached
+oja          85%  not reached
+oja          88%  not reached
+postwin      70%    6.14e+05    691 pJ    9.2 nJ   0.397
+postwin      75%    9.56e+05   1.11 nJ   15.5 nJ   0.290
+postwin      80%    1.67e+06   2.07 nJ   31.9 nJ   0.200
+postwin      85%    2.14e+07   28.7 nJ   99.8 nJ   0.099
+postwin      88%  not reached

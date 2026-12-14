@@ -1,0 +1,12 @@
+CMO-HfO2 (Garg Table 1, sf=1.05, sf_pd=1; Joule write energy, assumed 200 ns pulses): selection on validation accuracy, report on test accuracy; 3 configurations, seeds per configuration [5]
+rule      target  val energy     test energy (se%)  seeds reach  configuration
+vdsp         70%      176 uJ       172 uJ (+-0.8%)  5/5          vdsp ep=0 ratio=0 P_VBG0.99_P_VTH12
+vdsp         75%      236 uJ       195 uJ (+-3.2%)  5/5          vdsp ep=0 ratio=0 P_VBG0.99_P_VTH12
+vdsp         80%      584 uJ       439 uJ (+-5.7%)  5/5          vdsp ep=0 ratio=0 P_VBG0.99_P_VTH12
+vdsp         85%  not reached
+
+Accuracy of every configuration, mean over seeds: peak of the seed-mean curve, validation then test, and test at the last checkpoint
+configuration                                seeds  val peak test peak test final test se
+vdsp ep=0 ratio=0 P_VBG0.99_P_VTH16              5     83.4%     84.1%      84.1%    0.4
+vdsp ep=0 ratio=0 P_VBG0.99_P_VTH12              5     82.6%     83.6%      83.0%    0.2
+vdsp ep=0 ratio=0 P_VBG0.99_P_VTH8               5     80.6%     81.2%      80.0%    0.3

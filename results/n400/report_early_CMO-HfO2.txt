@@ -1,0 +1,32 @@
+CMO-HfO2 (Garg Table 1, sf=1.05, sf_pd=1; Joule write energy, assumed 200 ns pulses): selection on validation accuracy, report on test accuracy; 7 configurations, seeds per configuration [5]
+rule      target  val energy     test energy (se%)  seeds reach  configuration
+all2all      70%      177 uJ       155 uJ (+-3.9%)  5/5          all2all ep=0.02 ratio=0
+all2all      75%      307 uJ       265 uJ (+-1.9%)  5/5          all2all ep=0.02 ratio=0
+all2all      80%      706 uJ       541 uJ (+-5.3%)  5/5          all2all ep=0.02 ratio=0
+all2all      85%  not reached
+all2all      87%  not reached
+nearest      70%      140 uJ       121 uJ (+-5.8%)  5/5          nearest ep=0.04 ratio=0
+nearest      75%      262 uJ       219 uJ (+-6.2%)  5/5          nearest ep=0.04 ratio=0
+nearest      80%      663 uJ       436 uJ (+-6.7%)  5/5          nearest ep=0.04 ratio=0
+nearest      85%  not reached
+nearest      87%  not reached
+oja          70%     1.24 mJ      1.12 mJ (+-3.4%)  5/5          oja eh=0.00025 P_VTH12
+oja          75%     2.01 mJ      1.71 mJ (+-2.6%)  5/5          oja eh=0.00025 P_VTH12
+oja          80%  not reached
+oja          85%  not reached
+oja          87%  not reached
+postwin      70%      144 uJ       124 uJ (+-4.5%)  5/5          postwin ep=0.02 ratio=0
+postwin      75%      237 uJ       208 uJ (+-4.7%)  5/5          postwin ep=0.02 ratio=0
+postwin      80%      399 uJ       345 uJ (+-2.6%)  5/5          postwin ep=0.04 ratio=0.5
+postwin      85%     1.33 mJ       964 uJ (+-3.1%)  5/5          postwin ep=0.04 ratio=0.5
+postwin      87%  not reached
+
+Accuracy of every configuration, mean over seeds: peak of the seed-mean curve, validation then test, and test at the last checkpoint
+configuration                                seeds  val peak test peak test final test se
+all2all ep=0.02 ratio=0                          5     83.5%     84.7%      84.7%    0.3
+all2all ep=0.01 ratio=0                          5     82.0%     83.3%      83.3%    0.2
+nearest ep=0.04 ratio=0                          5     83.3%     84.6%      84.0%    0.4
+nearest ep=0.02 ratio=0                          5     83.0%     84.2%      84.2%    0.5
+oja eh=0.00025 P_VTH12                           5     77.8%     79.2%      79.2%    0.4
+postwin ep=0.04 ratio=0.5                        5     86.5%     87.5%      87.5%    0.2
+postwin ep=0.02 ratio=0                          5     83.9%     85.2%      84.5%    0.3

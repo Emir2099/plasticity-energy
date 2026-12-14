@@ -1,0 +1,25 @@
+CMO-HfO2 (Garg Table 1, sf=1.05, sf_pd=1; Joule write energy, assumed 200 ns pulses)
+E_bit = kT ln(1/delta) = 2.87e-21 J (T = 300 K, delta = 0.5); b = ceil(log2 n_states) of the device table; selection on acc_val, report on acc
+Counts are means over seeds at the target. gap = modelled Joule energy / E_ref, E_ref = (W + M) b E_bit, W = write pulses.
+rule      target         M    pulses       ops     steps     reads    E_write   J/pulse  E_total      E_ref   write gap (se%)  total gap (se%)   gap, W=ops gap, W=steps
+all2all      70%    313600  5.00e+05  4.89e+05  5.00e+05  1.51e+08    30.7 uJ  6.14e-11   155 uJ    11.7 fJ    2.63e+09 (1.4)   1.32e+10 (2.1)     2.66e+09     2.63e+09
+all2all      75%    313600  7.71e+05  7.56e+05  7.71e+05  2.47e+08    49.9 uJ  6.47e-11   265 uJ    15.6 fJ    3.20e+09 (0.7)   1.70e+10 (0.9)     3.25e+09     3.20e+09
+all2all      80%    313600  1.28e+06  1.26e+06  1.28e+06  4.67e+08    91.1 uJ  7.10e-11   541 uJ    22.9 fJ    3.97e+09 (1.4)   2.36e+10 (2.5)     4.02e+09     3.97e+09
+all2all      85%  not reached (acc_val)
+nearest      70%    313600  4.90e+05  4.77e+05  4.90e+05  1.09e+08    31.7 uJ  6.46e-11   121 uJ    11.5 fJ    2.74e+09 (2.4)   1.05e+10 (2.7)     2.78e+09     2.74e+09
+nearest      75%    313600  8.05e+05  7.87e+05  8.05e+05  1.89e+08    54.3 uJ  6.75e-11   219 uJ    16.1 fJ    3.37e+09 (1.9)   1.36e+10 (2.7)     3.43e+09     3.37e+09
+nearest      80%    313600  1.35e+06  1.33e+06  1.35e+06  3.51e+08    98.3 uJ  7.26e-11   436 uJ    23.9 fJ    4.09e+09 (1.7)   1.81e+10 (3.0)     4.15e+09     4.09e+09
+nearest      85%  not reached (acc_val)
+oja          70%    313600  5.30e+05  5.30e+05  5.30e+05  1.34e+09    31.8 uJ  6.01e-11  1.12 mJ    12.1 fJ    2.63e+09 (1.5)   9.27e+10 (1.6)     2.63e+09     2.63e+09
+oja          75%    313600  7.68e+05  7.68e+05  7.68e+05  1.96e+09    48.5 uJ  6.32e-11  1.71 mJ    15.5 fJ    3.12e+09 (1.0)   1.10e+11 (1.0)     3.12e+09     3.12e+09
+oja          80%  not reached (acc_val)
+oja          85%  not reached (acc_val)
+postwin      70%    313600  4.38e+05  4.38e+05  4.38e+05  1.21e+08    26.4 uJ  6.01e-11   124 uJ    10.8 fJ    2.44e+09 (2.2)   1.15e+10 (2.0)     2.44e+09     2.44e+09
+postwin      75%    313600  6.70e+05  6.70e+05  6.70e+05  1.94e+08    42.3 uJ  6.31e-11   208 uJ    14.1 fJ    2.99e+09 (1.8)   1.47e+10 (2.1)     2.99e+09     2.99e+09
+postwin      80%    313600  3.28e+06  3.12e+06  3.21e+06  1.77e+08     199 uJ  6.08e-11   345 uJ    51.5 fJ    3.87e+09 (0.2)   6.69e+09 (0.4)     4.04e+09     3.94e+09
+postwin      85%    313600  8.21e+06  7.93e+06  7.41e+06  5.14e+08     510 uJ  6.22e-11   964 uJ     122 fJ    4.17e+09 (0.2)   7.88e+09 (0.5)     4.31e+09     4.60e+09
+
+Rescaling with delta: E_ref grows by ln(1/delta') / ln(1/delta), so every gap above is divided by that factor (the order of the rules does not change).
+  delta' = 0.001: E_bit = 2.86e-20 J, gaps divided by 9.97
+  delta' = 1e-06: E_bit = 5.72e-20 J, gaps divided by 19.9
+  delta' = 1e-09: E_bit = 8.58e-20 J, gaps divided by 29.9

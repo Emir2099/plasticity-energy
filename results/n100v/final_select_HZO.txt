@@ -1,0 +1,10 @@
+postwin  ep=0.02 ratio=0.5 eh=0.0 variant=None: 70% 6.16 nJ, 75% 14.1 nJ, peak 78.8%
+postwin  ep=0.04 ratio=0.0 eh=0.0 variant=None: 70% 2.71 nJ, 75% -, peak 73.8%
+postwin  ep=0.04 ratio=0.25 eh=0.0 variant=None: 70% 4.42 nJ, 75% 15.4 nJ, peak 77.6%
+postwin  ep=0.02 ratio=0.0 eh=0.0 variant=None: 70% 4.72 nJ, 75% 10.1 nJ, peak 75.7%
+nearest  ep=0.08 ratio=0.0 eh=0.0 variant=None: 70% 3.78 nJ, 75% -, peak 74.9%
+nearest  ep=0.04 ratio=0.0 eh=0.0 variant=None: 70% 3.3 nJ, 75% -, peak 74.4%
+all2all  ep=0.04 ratio=0.0 eh=0.0 variant=None: 70% 3.09 nJ, 75% -, peak 74.6%
+all2all  ep=0.08 ratio=0.0 eh=0.0 variant=None: 70% 4.61 nJ, 75% -, peak 73.3%
+oja      ep=0.0 ratio=0.0 eh=0.0005 variant=None: 70% -, 75% -, peak 67.6%
+wrote 9 configurations to results/n100v/final_cfg_HZO.json

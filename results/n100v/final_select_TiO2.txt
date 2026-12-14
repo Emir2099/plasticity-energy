@@ -1,0 +1,12 @@
+postwin  ep=0.02 ratio=0.5 eh=0.0 variant=None: 70% 125 uJ, 75% 217 uJ, peak 80.2%
+postwin  ep=0.01 ratio=0.0 eh=0.0 variant=None: 70% 29.6 uJ, 75% 162 uJ, peak 75.9%
+postwin  ep=0.01 ratio=0.25 eh=0.0 variant=None: 70% 42.9 uJ, 75% 175 uJ, peak 76.6%
+postwin  ep=0.01 ratio=1.0 eh=0.0 variant=None: 70% 62.6 uJ, 75% 145 uJ, peak 78.4%
+postwin  ep=0.02 ratio=1.0 eh=0.0 variant=None: 70% 81.4 uJ, 75% 152 uJ, peak 79.4%
+nearest  ep=0.01 ratio=0.0 eh=0.0 variant=None: 70% 50.9 uJ, 75% 275 uJ, peak 75.8%
+nearest  ep=0.02 ratio=0.0 eh=0.0 variant=None: 70% 43.8 uJ, 75% 415 uJ, peak 75.3%
+nearest  ep=0.0025 ratio=0.0 eh=0.0 variant=None: 70% 192 uJ, 75% 401 uJ, peak 75.3%
+all2all  ep=0.01 ratio=0.0 eh=0.0 variant=None: 70% 43.3 uJ, 75% 141 uJ, peak 76.3%
+all2all  ep=0.01 ratio=0.25 eh=0.0 variant=None: 70% 69.8 uJ, 75% -, peak 73.9%
+oja      ep=0.0 ratio=0.0 eh=0.0005 variant=None: 70% 79.8 uJ, 75% -, peak 72.1%
+wrote 11 configurations to results/n100v/final_cfg_TiO2.json

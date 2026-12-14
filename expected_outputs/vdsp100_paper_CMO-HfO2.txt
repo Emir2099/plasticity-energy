@@ -1,0 +1,8 @@
+target 60%
+   vdsp       33.2 uJ +-  6.7%  N=100 P_VTH8                       samples    513
+target 70%
+   vdsp        148 uJ +- 17.5%  N=100 P_VTH8                       samples   1836
+target 75%
+   vdsp     not reached by all 5 seeds
+target 78%
+   vdsp     not reached by all 5 seeds

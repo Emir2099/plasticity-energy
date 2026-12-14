@@ -1,0 +1,8 @@
+target 60%
+   postwin    1.62 nJ +-  2.0%  N=100 rate=0.04 ltd_ratio=0.0      samples    430
+target 70%
+   postwin     3.3 nJ +- 19.5%  N=100 rate=0.04 ltd_ratio=0.0      samples    883
+target 75%
+   postwin    14.3 nJ +- 14.7%  N=100 rate=0.02 ltd_ratio=0.25     samples   3169
+target 78%
+   postwin  not reached by all 5 seeds

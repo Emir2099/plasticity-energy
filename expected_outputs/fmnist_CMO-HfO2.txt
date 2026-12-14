@@ -1,0 +1,29 @@
+CMO-HfO2 (Garg Table 1, sf=1.05, sf_pd=1; Joule write energy, assumed 200 ns pulses): selection on validation accuracy, report on test accuracy; 8 configurations, seeds per configuration [5]
+rule      target  val energy     test energy (se%)  seeds reach  configuration
+all2all      55%      206 uJ       203 uJ (+-3.6%)  5/5          all2all ep=0.02 ratio=0
+all2all      60%      369 uJ       366 uJ (+-3.9%)  5/5          all2all ep=0.02 ratio=0
+all2all      65%      791 uJ       838 uJ (+-4.8%)  5/5          all2all ep=0.02 ratio=0
+all2all      68%     1.35 mJ      1.57 mJ (+-7.4%)  5/5          all2all ep=0.04 ratio=0
+nearest      55%      233 uJ       228 uJ (+-3.7%)  5/5          nearest ep=0.04 ratio=0
+nearest      60%      406 uJ       405 uJ (+-5.2%)  5/5          nearest ep=0.04 ratio=0
+nearest      65%      833 uJ       936 uJ (+-6.1%)  5/5          nearest ep=0.04 ratio=0
+nearest      68%     1.41 mJ     1.93 mJ (+-15.1%)  5/5          nearest ep=0.04 ratio=0
+oja          55%      528 uJ       537 uJ (+-4.9%)  5/5          oja eh=0.0005
+oja          60%     1.02 mJ      1.04 mJ (+-6.3%)  5/5          oja eh=0.0005
+oja          65%  not reached
+oja          68%  not reached
+postwin      55%      180 uJ       214 uJ (+-8.3%)  5/5          postwin ep=0.02 ratio=0.5
+postwin      60%      313 uJ       332 uJ (+-7.5%)  5/5          postwin ep=0.02 ratio=0.5
+postwin      65%      649 uJ       742 uJ (+-6.1%)  5/5          postwin ep=0.02 ratio=0.5
+postwin      68%     1.31 mJ     1.63 mJ (+-12.1%)  5/5          postwin ep=0.04 ratio=0
+
+Accuracy of every configuration, mean over seeds: peak of the seed-mean curve, validation then test, and test at the last checkpoint
+configuration                                seeds  val peak test peak test final test se
+all2all ep=0.04 ratio=0                          5     69.8%     69.0%      68.8%    0.3
+all2all ep=0.02 ratio=0                          5     69.8%     69.0%      69.0%    0.3
+nearest ep=0.02 ratio=0                          5     70.0%     69.0%      69.0%    0.2
+nearest ep=0.04 ratio=0                          5     69.7%     68.8%      68.8%    0.1
+oja eh=0.0005                                    5     63.0%     62.5%      61.8%    0.3
+postwin ep=0.02 ratio=0.5                        5     70.1%     69.0%      69.0%    0.2
+postwin ep=0.04 ratio=0                          5     69.6%     68.9%      68.7%    0.3
+postwin ep=0.02 ratio=0                          5     69.8%     68.9%      68.9%    0.3

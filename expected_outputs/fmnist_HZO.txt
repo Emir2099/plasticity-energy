@@ -1,0 +1,26 @@
+HZO (Garg Table 1, sf=1.05, sf_pd=1.2; Joule write energy, assumed 200 ns pulses): selection on validation accuracy, report on test accuracy; 5 configurations, seeds per configuration [5]
+rule      target  val energy     test energy (se%)  seeds reach  configuration
+all2all      55%     9.03 nJ      9.41 nJ (+-5.1%)  5/5          all2all ep=0.04 ratio=0
+all2all      60%     14.6 nJ      15.8 nJ (+-6.6%)  5/5          all2all ep=0.04 ratio=0
+all2all      65%     28.9 nJ      34.3 nJ (+-2.4%)  5/5          all2all ep=0.04 ratio=0
+all2all      68%     60.9 nJ     88.1 nJ (+-15.4%)  5/5          all2all ep=0.04 ratio=0
+nearest      55%     10.3 nJ      10.3 nJ (+-2.3%)  5/5          nearest ep=0.04 ratio=0
+nearest      60%     17.7 nJ        19 nJ (+-4.6%)  5/5          nearest ep=0.04 ratio=0
+nearest      65%     36.9 nJ      39.9 nJ (+-7.1%)  5/5          nearest ep=0.04 ratio=0
+nearest      68%     76.5 nJ       100 nJ (+-7.4%)  5/5          nearest ep=0.04 ratio=0
+oja          55%     31.5 nJ        32 nJ (+-2.0%)  5/5          oja eh=0.0005
+oja          60%     52.2 nJ      53.1 nJ (+-4.5%)  5/5          oja eh=0.0005
+oja          65%  not reached
+oja          68%  not reached
+postwin      55%     9.45 nJ      9.09 nJ (+-9.3%)  5/5          postwin ep=0.04 ratio=0
+postwin      60%       15 nJ      16.2 nJ (+-4.7%)  5/5          postwin ep=0.04 ratio=0
+postwin      65%     26.2 nJ      28.3 nJ (+-4.9%)  5/5          postwin ep=0.04 ratio=0
+postwin      68%     44.2 nJ        59 nJ (+-9.3%)  5/5          postwin ep=0.04 ratio=0
+
+Accuracy of every configuration, mean over seeds: peak of the seed-mean curve, validation then test, and test at the last checkpoint
+configuration                                seeds  val peak test peak test final test se
+all2all ep=0.04 ratio=0                          5     70.2%     69.5%      67.7%    0.3
+nearest ep=0.04 ratio=0                          5     69.6%     68.7%      68.7%    0.1
+oja eh=0.0005                                    5     63.5%     63.3%      61.5%    0.5
+postwin ep=0.04 ratio=0                          5     69.9%     68.8%      68.0%    0.4
+postwin ep=0.04 ratio=0.5                        5     69.7%     68.7%      68.2%    0.6

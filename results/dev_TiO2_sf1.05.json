@@ -1,0 +1,38 @@
+{
+ "name": "TiO2 (Garg Table 1, sf=1.05, sf_pd=1.057; Joule write energy, assumed 200 ns pulses)",
+ "read": {
+  "model": "conductance",
+  "v_read_V": 0.1,
+  "t_read_s": 2e-07,
+  "g_max_S": 0.0005
+ },
+ "write": {
+  "ltp": {
+   "model": "conductance",
+   "e_fixed_J": 0.0,
+   "v_V": 1.5036,
+   "t_s": 2e-07,
+   "g_max_S": 0.0005
+  },
+  "ltd": {
+   "model": "conductance",
+   "e_fixed_J": 0.0,
+   "v_V": 1.7346955499999999,
+   "t_s": 2e-07,
+   "g_max_S": 0.0005
+  },
+  "e_per_write_op_J": 0.0
+ },
+ "e_input_spike_J": 0.0,
+ "e_output_spike_J": 0.0,
+ "e_rule_eval_J": 0.0,
+ "p_static_W": 0.0,
+ "sample_time_s": 0.1,
+ "table": {
+  "kind": "window",
+  "tag": "window_TiO2_sf1.05_pd1.057",
+  "gmin_ratio": 0.13333333333333333,
+  "pulses_ltp": 64.41747000933948,
+  "pulses_ltd": 21.433690940176817
+ }
+}
